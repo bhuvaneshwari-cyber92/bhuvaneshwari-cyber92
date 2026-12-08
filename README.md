@@ -117,6 +117,8 @@ Anna University, India
 - Junior Cybersecurity Analyst
 - SOC Analyst
 - Information Security Analyst
+- Network Support/Technician
+- Network Analyst
 
 ---
 
