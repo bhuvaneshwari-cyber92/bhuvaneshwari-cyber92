@@ -87,14 +87,17 @@ Built a two-VM Windows 11 SIEM lab using Splunk Enterprise and Universal Forward
 - Mapped security risks to NIST controls.
 - Developed risk mitigation recommendations.
 
-### 5. Enterprise Network Security Monitoring & Incident Response Lab
-**Technologies:** Wazuh SIEM, Suricata IDS/IPS, OPNsense, Windows Server, Linux, Wireshark
+### 5. Enterprise Network Configuration & Troubleshooting Lab
+**Technologies:** OPNsense, Windows Server, Linux, VMware, Wireshark, Networking, Firewalls
 
-- Built a virtual enterprise network with segmented networks and firewall configurations.
-- Configured SIEM monitoring to collect and analyze Windows and Linux security logs.
-- Investigated security events and suspicious network activity using Wazuh and Wireshark.
-- Implemented access controls, network security policies and intrusion detection.
-- Documented security incidents and recommended remediation measures.
+- Built a virtual enterprise network with three network segments, configuring IP addressing, routing, and firewall policies using OPNsense.
+- Configured network infrastructure and access restrictions to enable secure communication between virtual systems.
+- Troubleshot network connectivity and analyzed network traffic across Windows and Linux environments using Wireshark.
+- Configured Windows Server and Active Directory to explore user access, permissions, and centralized administration.
+- Tested 5+ network security scenarios to investigate traffic, identify configuration issues, and validate firewall behavior.
+- Documented network configurations, troubleshooting steps, and remediation findings.
+
+---
 
 ## 🎓 Education
 
