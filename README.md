@@ -1,6 +1,6 @@
 # Hi, I'm Bhuvaneshwari Gopalakrishnan 👋
 
-### Tech Support | Cybersecurity | Security Operations
+### Tech Support | Cybersecurity | Security Operations | CompTIA A+ | CCNA (Routing and Switching) | CompTIA Security+ (In Progress)
 
 I'm a Tech Support and Cybersecurity professional with experience in technical troubleshooting, incident management, Windows environments, user access management, and information security.
 
