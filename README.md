@@ -72,12 +72,13 @@ I enjoy building practical technical labs, investigating security events, troubl
 Built a two-VM Windows 11 SIEM lab using Splunk Enterprise and Universal Forwarder to collect, forward, and investigate Windows Security events.
 
 ### 3. Active Directory Identity & Access Management Lab
-**Technologies:** Windows Server 2022, Active Directory, PowerShell, Group Policy
 
-- Created and managed Active Directory users and security groups.
-- Simulated employee onboarding and offboarding.
-- Implemented role-based access control.
-- Applied least privilege principles.
+**Technologies:** Windows Server 2022, Active Directory, PowerShell, NTFS Permissions, SMB File Sharing
+
+- Created and managed Active Directory users, organizational units, and department security groups.
+- Configured department-based folder permissions using NTFS ACLs and PowerShell.
+- Implemented role-based access control (RBAC) and least-privilege principles.
+- Tested authorized and unauthorized access for IT, HR, and Finance users.
 
 ### 4. Cybersecurity & Privacy Risk Assessment
 **Technologies:** NIST SP 800-53, OWASP, Risk Assessment
