@@ -76,9 +76,11 @@ Built a two-VM Windows 11 SIEM lab using Splunk Enterprise and Universal Forward
 **Technologies:** Windows Server 2022, Active Directory, PowerShell, NTFS Permissions, SMB File Sharing
 
 - Created and managed Active Directory users, organizational units, and department security groups.
-- Configured department-based folder permissions using NTFS ACLs and PowerShell.
+- Configured department-based folder permissions using NTFS ACLs.
 - Implemented role-based access control (RBAC) and least-privilege principles.
-- Tested authorized and unauthorized access for IT, HR, and Finance users.
+- Tested authorized and unauthorized access using domain credentials.
+
+**[View Project on GitHub](https://github.com/bhuvaneshwari-cyber92/Active-Directory-IAM-Lab)**
 
 ### 4. Cybersecurity & Privacy Risk Assessment
 **Technologies:** NIST SP 800-53, OWASP, Risk Assessment
